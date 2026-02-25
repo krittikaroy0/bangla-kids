@@ -1,0 +1,45 @@
+{
+  "letters": [
+    {"letter": "অ", "image": "images/a.jpg", "audio": "audio/a.mp3"},
+    {"letter": "আ", "image": "images/aa.jpg", "audio": "audio/aa.mp3"},
+    {"letter": "ই", "image": "images/i.jpg", "audio": "audio/i.mp3"},
+    {"letter": "ঈ", "image": "images/ii.jpg", "audio": "audio/ii.mp3"},
+    {"letter": "উ", "image": "images/u.jpg", "audio": "audio/u.mp3"},
+    {"letter": "ঊ", "image": "images/uu.jpg", "audio": "audio/uu.mp3"}
+  ],
+
+  "words": [
+    {"word": "আপেল", "image": "images/apple.jpg", "audio": "audio/apple.mp3"},
+    {"word": "বাঘ", "image": "images/tiger.jpg", "audio": "audio/tiger.mp3"},
+    {"word": "হাতি", "image": "images/elephant.jpg", "audio": "audio/elephant.mp3"},
+    {"word": "কাক", "image": "images/crow.jpg", "audio": "audio/crow.mp3"},
+    {"word": "মাছ", "image": "images/fish.jpg", "audio": "audio/fish.mp3"},
+    {"word": "আম", "image": "images/mango.jpg", "audio": "audio/mango.mp3"}
+  ],
+
+  "poems": [
+    {
+      "title": "আয় আয় চাঁদ মামা",
+      "poem_text": "আয় আয় চাঁদ মামা\nটিপ দিয়ে যা\nচাঁদের কপালে\nচাঁদ টিপ দিয়ে যা।",
+      "audio": "audio/moon_rhyme.mp3"
+    },
+    {
+      "title": "একটি বাঘ ছিল",
+      "poem_text": "একটি বাঘ ছিল\nবনের রাজা\nসব প্রাণীর বন্ধু\nসবাইকে ভালোবাসে।",
+      "audio": "audio/tiger_rhyme.mp3"
+    }
+  ],
+
+  "stories": [
+    {
+      "title": "সিংহ ও ইঁদুর",
+      "content": "একবার এক সিংহ ঘুমাচ্ছিল।\nএকটি ইঁদুর তার লেজে খেলা করছিল।\nসিংহ তাকে ধরেছিল কিন্তু ইঁদুর বলল, আমি একদিন তোমাকে সাহায্য করব।\nসিংহ ছেড়ে দিল।\nপরবর্তী দিনে ইঁদুর সিংহকে জাল থেকে মুক্ত করল।",
+      "audio": "audio/lion_mouse.mp3"
+    },
+    {
+      "title": "তৃষ্ণার্ত কাক",
+      "content": "একটি কাক খুব তৃষ্ণার্ত ছিল।\nএকটি পাত্রে পানি খুঁজে পেয়েছিল।\nপাথর ফেলে পানি উপরে আসল এবং কাক পানি পান করল।",
+      "audio": "audio/thirsty_crow.mp3"
+    }
+  ]
+}

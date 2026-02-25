@@ -1,0 +1,12 @@
+body {
+    font-family: 'Noto Sans Bengali', sans-serif;
+}
+.card-title {
+    font-size: 2rem;
+}
+.card-text {
+    font-size: 1.2rem;
+}
+img {
+    cursor: pointer;
+}
